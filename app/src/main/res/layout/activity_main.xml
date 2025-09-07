@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:background="@drawable/android_1440x2560_wallpaper_02017"
+    >
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/jdl"
+        android:textColor="@color/black"
+        android:textSize="35sp"
+        android:gravity="center"
+        android:layout_marginBottom="50dp"/>
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="221dp"
+        app:srcCompat="@mipmap/pp"
+        android:layout_marginBottom="100dp"/>
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#27AEB9"
+        android:text="@string/nm"
+        android:textColor="@color/black"
+        android:textSize="28sp"
+        android:gravity="center"
+        android:layout_marginBottom="30dp"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/kls"
+        android:textSize="28sp"
+        android:textColor="@color/black"
+        android:background="#27AEB9"
+        android:gravity="center"
+        android:layout_marginBottom="30dp"
+        />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#27AEB9"
+        android:text="@string/nb"
+        android:textColor="@color/black"
+        android:textSize="28sp"
+        android:gravity="center"
+        android:layout_marginBottom="40dp"
+        />
+
+    <Button
+        android:id="@+id/btnLanjut"
+        android:layout_width="match_parent"
+        android:layout_height="75dp"
+        android:text="@string/b"
+        android:textSize="30sp"
+        android:gravity="center"
+        android:backgroundTint="#673AB7"
+        android:textColor="@color/white"
+        android:layout_marginBottom="40dp"
+         />
+
+
+
+
+</LinearLayout>

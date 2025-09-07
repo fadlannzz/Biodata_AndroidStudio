@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Project1</string>
+    <string name="nm">Nama:Fadlan Khoirul Annam</string>
+    <string name="kls">Kelas:XI PPLG A</string>
+    <string name="nb">No Absen:15</string>
+    <string name="b">Next</string>
+    <string name="t">Toast</string>
+    <string name="c">Count</string>
+    <string name="jdl">PROFIL</string>
+    <string name="nmbr">0</string>
+</resources>

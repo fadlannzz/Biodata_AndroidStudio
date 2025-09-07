@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".CountActivity"
+    android:padding="16dp"
+    android:background="#FFEB3B">
+
+    <!-- Tombol Toast (Reset) -->
+    <Button
+        android:id="@+id/button"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_marginBottom="10dp"
+        android:text="@string/t"
+        android:textSize="28sp"
+        android:textColor="@color/white"
+        android:backgroundTint="#00008B"
+        app:cornerRadius="0dp"
+        />
+
+    <!-- Angka -->
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="@string/nmbr"
+        android:textColor="#00008B"
+        android:textSize="120sp"
+        android:textStyle="bold"
+        android:background="#FFEB3B"/>
+
+    <!-- Tombol Count (Tambah) -->
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:text="@string/c"
+        android:textSize="28sp"
+        android:textColor="@color/white"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#00008B"
+        app:cornerRadius="0dp"
+        />
+</LinearLayout>
